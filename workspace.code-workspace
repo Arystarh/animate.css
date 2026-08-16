@@ -1,5 +1,10 @@
 {
-	"folders": [],
+	"folders": [
+		{
+			"path": "."
+		}
+	],
 	"settings": {
+		"window.autoDetectColorScheme": true
 	}
 }

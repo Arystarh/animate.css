@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compile MP3Player",
+      "type": "shell",
+      "command": "javac",
+      "args": [
+        "-cp",
+        ".;jlayer.jar",
+        "MP3Player.java"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run MP3Player",
+      "type": "shell",
+      "command": "java",
+      "args": [
+        "-cp",
+        ".;jlayer.jar",
+        "MP3Player"
+      ],
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
